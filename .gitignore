@@ -1,0 +1,12 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 编辑器
+.vscode/
+
+# 数据集与训练日志（体积较大，可按需自行下载/重新划分）
+fruits-main/
+fruits-main_split/
+logs/
+data/
